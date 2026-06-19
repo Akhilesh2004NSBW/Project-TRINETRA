@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>PROJECT TRINETRA | Defence Research & Development
+            Initiative</title>
+
+        <style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+}
+
+body{
+background:#050816;
+color:white;
+overflow-x:hidden;
+}
+
+header{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+padding:20px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:rgba(0,0,0,.6);
+backdrop-filter:blur(10px);
+z-index:1000;
+}
+
+.logo{
+font-size:28px;
+font-weight:bold;
+color:#00e5ff;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:30px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+transition:.3s;
+}
+
+nav a:hover{
+color:#00e5ff;
+}
+
+.hero{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:0 10%;
+background:
+linear-gradient(rgba(5,8,22,.85),
+rgba(5,8,22,.95));
+}
+
+.hero-content h1{
+font-size:4rem;
+margin-bottom:20px;
+line-height:1.2;
+}
+
+.hero-content span{
+color:#00e5ff;
+}
+
+.hero-content p{
+max-width:900px;
+margin:auto;
+font-size:1.2rem;
+line-height:1.8;
+color:#cfcfcf;
+}
+
+.btn-group{
+margin-top:40px;
+}
+
+.btn{
+display:inline-block;
+padding:15px 35px;
+margin:10px;
+background:#00e5ff;
+color:#050816;
+text-decoration:none;
+border-radius:50px;
+font-weight:bold;
+transition:.3s;
+}
+
+.btn:hover{
+transform:translateY(-5px);
+}
+
+.section{
+padding:100px 10%;
+}
+
+.section-title{
+font-size:3rem;
+text-align:center;
+margin-bottom:50px;
+color:#00e5ff;
+}
+
+.about p{
+font-size:1.1rem;
+line-height:2;
+max-width:1000px;
+margin:auto;
+text-align:center;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:30px;
+}
+
+.card{
+background:#0d1326;
+padding:40px;
+border-radius:15px;
+transition:.4s;
+border:1px solid rgba(0,229,255,.2);
+}
+
+.card:hover{
+transform:translateY(-10px);
+border-color:#00e5ff;
+}
+
+.card h3{
+margin-bottom:15px;
+color:#00e5ff;
+}
+
+.card p{
+line-height:1.8;
+}
+
+.vision{
+text-align:center;
+max-width:1000px;
+margin:auto;
+font-size:1.1rem;
+line-height:2;
+}
+
+.contact{
+text-align:center;
+}
+
+.contact p{
+margin:15px 0;
+}
+
+footer{
+background:#000;
+text-align:center;
+padding:30px;
+margin-top:50px;
+}
+
+@media(max-width:768px){
+
+.hero-content h1{
+font-size:2.3rem;
+}
+
+nav{
+display:none;
+}
+
+.section-title{
+font-size:2rem;
+}
+
+}
+
+</style>
+    </head>
+    <body>
+
+        <header>
+
+            <div class="logo">PROJECT TRINETRA</div>
+
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="products.html">R&D</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+
+        </header>
+
+        <section class="hero">
+
+            <div class="hero-content">
+
+                <h1>
+                    Building India's Future Through
+                    <span>Technology & Defence Innovation</span>
+                </h1>
+
+                <p>
+                    Project TRINETRA is a Defence Research & Development
+                    initiative focused on advanced technologies,
+                    artificial intelligence, autonomous systems,
+                    intelligent surveillance, software engineering,
+                    and future innovation.
+                </p>
+
+                <div class="btn-group">
+                    <a href="products.html" class="btn">Explore Project</a>
+                    <a href="contact.html" class="btn">Contact Us</a>
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="section about">
+
+            <h2 class="section-title">
+                About Project TRINETRA
+            </h2>
+
+            <p>
+                Project TRINETRA is a long-term technology and
+                research initiative dedicated to developing
+                next-generation solutions across AI, software,
+                automation, data intelligence and future
+                defence-oriented research domains.
+
+                The Website Development & AI Solutions division
+                represents Phase 1 of the project, designed to
+                establish the technological foundation and
+                generate resources for future R&D expansion.
+            </p>
+
+        </section>
+
+        <section class="section">
+
+            <h2 class="section-title">
+                Our Services
+            </h2>
+
+            <div class="cards">
+
+                <div class="card">
+                    <h3>Website Development</h3>
+                    <p>
+                        Modern responsive websites,
+                        business platforms and custom web solutions.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <h3>AI Solutions</h3>
+                    <p>
+                        Artificial intelligence tools,
+                        automation systems and intelligent workflows.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <h3>Software Development</h3>
+                    <p>
+                        Custom software products,
+                        applications and digital transformation solutions.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="section">
+
+            <h2 class="section-title">
+                Technology & R&D Vision
+            </h2>
+
+            <div class="vision">
+
+                <p>
+                    Our long-term vision is to contribute toward
+                    advanced technological research involving AI,
+                    autonomous systems, intelligent monitoring,
+                    data intelligence and future innovation
+                    capabilities.
+
+                    Project TRINETRA is committed to building a
+                    strong technological ecosystem capable of
+                    supporting research, innovation and
+                    next-generation solutions.
+                </p>
+
+            </div>
+
+        </section>
+
+        <section class="section contact">
+
+            <h2 class="section-title">
+                Contact Us
+            </h2>
+
+            <p>Email: akhileshpant2004@gmail.com</p>
+            <p>Phone: +91 8477802902</p>
+            <p>India</p>
+
+        </section>
+
+        <footer>
+
+            <p>
+                © 2026 PROJECT TRINETRA
+                All Rights Reserved.
+            </p>
+
+        </footer>
+
+    </body>
+</html>

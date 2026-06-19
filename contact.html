@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Contact Us | PROJECT TRINETRA</title>
+
+        <style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#050816;
+color:white;
+overflow-x:hidden;
+}
+
+header{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+padding:20px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:rgba(0,0,0,.6);
+backdrop-filter:blur(10px);
+z-index:1000;
+}
+
+.logo{
+font-size:28px;
+font-weight:bold;
+color:#00e5ff;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:30px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+transition:.3s;
+}
+
+nav a:hover{
+color:#00e5ff;
+}
+
+.hero{
+height:60vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:0 10%;
+background:
+linear-gradient(rgba(5,8,22,.85),
+rgba(5,8,22,.95));
+}
+
+.hero-content h1{
+font-size:4rem;
+margin-bottom:20px;
+}
+
+.hero-content span{
+color:#00e5ff;
+}
+
+.hero-content p{
+max-width:900px;
+margin:auto;
+font-size:1.2rem;
+line-height:1.8;
+color:#cfcfcf;
+}
+
+.section{
+padding:100px 10%;
+}
+
+.section-title{
+font-size:3rem;
+text-align:center;
+margin-bottom:50px;
+color:#00e5ff;
+}
+
+.contact-wrapper{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:40px;
+}
+
+.contact-info{
+background:#0d1326;
+padding:40px;
+border-radius:15px;
+border:1px solid rgba(0,229,255,.2);
+}
+
+.contact-info h3{
+color:#00e5ff;
+margin-bottom:20px;
+}
+
+.contact-info p{
+margin-bottom:15px;
+line-height:1.8;
+color:#cfcfcf;
+}
+
+.contact-form{
+background:#0d1326;
+padding:40px;
+border-radius:15px;
+border:1px solid rgba(0,229,255,.2);
+}
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea{
+width:100%;
+padding:15px;
+margin-bottom:20px;
+background:#111827;
+border:1px solid rgba(255,255,255,.1);
+color:white;
+border-radius:8px;
+}
+
+.contact-form textarea{
+height:150px;
+resize:none;
+}
+
+.btn{
+display:inline-block;
+padding:15px 35px;
+background:#00e5ff;
+color:#050816;
+font-weight:bold;
+text-decoration:none;
+border:none;
+border-radius:50px;
+cursor:pointer;
+}
+
+.services{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+margin-top:40px;
+}
+
+.service-box{
+background:#0d1326;
+padding:30px;
+border-radius:15px;
+text-align:center;
+border:1px solid rgba(0,229,255,.2);
+}
+
+.service-box h3{
+color:#00e5ff;
+margin-bottom:15px;
+}
+
+footer{
+background:#000;
+text-align:center;
+padding:40px;
+}
+
+@media(max-width:900px){
+
+.contact-wrapper{
+grid-template-columns:1fr;
+}
+
+.hero-content h1{
+font-size:2.5rem;
+}
+
+nav{
+display:none;
+}
+
+.section-title{
+font-size:2rem;
+}
+
+}
+
+</style>
+
+    </head>
+
+    <body>
+
+        <header>
+
+            <div class="logo">
+                PROJECT TRINETRA
+            </div>
+
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+
+        </header>
+
+        <section class="hero">
+
+            <div class="hero-content">
+
+                <h1>
+                    Contact <span>Project TRINETRA</span>
+                </h1>
+
+                <p>
+
+                    Whether you need a website, software solution,
+                    AI integration, technology consulting, partnership,
+                    or want to discuss future innovation initiatives,
+                    our team is ready to assist you.
+
+                </p>
+
+            </div>
+
+        </section>
+
+        <section class="section">
+
+            <h2 class="section-title">
+                Let's Connect
+            </h2>
+
+            <div class="contact-wrapper">
+
+                <div class="contact-info">
+
+                    <h3>Get In Touch</h3>
+
+                    <p>
+                        <strong>Email:</strong><br>
+                        akhileshpant2004@gmail.com
+                    </p>
+
+                    <p>
+                        <strong>WhatsApp:</strong><br>
+                        +91 8477802902
+                    </p>
+
+                    <p>
+                        <strong>Location:</strong><br>
+                        India
+                    </p>
+
+                    <p>
+                        <strong>Response Time:</strong><br>
+                        Within 24–48 Hours
+                    </p>
+
+                    <p>
+                        We welcome project inquiries, partnerships,
+                        technology collaborations, internship discussions,
+                        and strategic opportunities.
+                    </p>
+
+                </div>
+
+                <div class="contact-form">
+
+                    <form>
+
+                        <input type="text" placeholder="Full Name" required>
+
+                        <input type="email" placeholder="Email Address"
+                            required>
+
+                        <input type="tel" placeholder="Phone Number">
+
+                        <input type="text" placeholder="Organization / Company">
+
+                        <select required>
+                            <option>Select Inquiry Type</option>
+                            <option>Website Development</option>
+                            <option>App Development</option>
+                            <option>Software Development</option>
+                            <option>AI Solutions</option>
+                            <option>Technology Consulting</option>
+                            <option>Partnership</option>
+                            <option>Research & Development</option>
+                            <option>Other</option>
+                        </select>
+
+                        <input type="text" placeholder="Project Budget">
+
+                        <textarea
+                            placeholder="Describe Your Requirements"></textarea>
+
+                        <button type="submit" class="btn">
+                            Submit Inquiry
+                        </button>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="section">
+
+            <h2 class="section-title">
+                Areas We Can Help With
+            </h2>
+
+            <div class="services">
+
+                <div class="service-box">
+                    <h3>Website Development</h3>
+                    <p>Corporate, business, portfolio and custom websites.</p>
+                </div>
+
+                <div class="service-box">
+                    <h3>Application Development</h3>
+                    <p>Mobile and desktop application solutions.</p>
+                </div>
+
+                <div class="service-box">
+                    <h3>Software Engineering</h3>
+                    <p>Custom software and enterprise solutions.</p>
+                </div>
+
+                <div class="service-box">
+                    <h3>AI Solutions</h3>
+                    <p>Automation, AI tools and intelligent systems.</p>
+                </div>
+
+                <div class="service-box">
+                    <h3>Technology Consulting</h3>
+                    <p>Strategic technology guidance and planning.</p>
+                </div>
+
+                <div class="service-box">
+                    <h3>Research Collaboration</h3>
+                    <p>Innovation, technology and R&D discussions.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <footer>
+
+            <p>
+                © 2026 PROJECT TRINETRA<br>
+                Technology • Innovation • Research • Development
+            </p>
+
+        </footer>
+
+    </body>
+</html>

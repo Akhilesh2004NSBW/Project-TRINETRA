@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Us | Project TRINETRA</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#050816;
+color:white;
+overflow-x:hidden;
+}
+
+header{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+padding:20px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:rgba(0,0,0,.6);
+backdrop-filter:blur(10px);
+z-index:1000;
+}
+
+.logo{
+font-size:28px;
+font-weight:bold;
+color:#00e5ff;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:30px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+transition:.3s;
+}
+
+nav a:hover{
+color:#00e5ff;
+}
+
+.hero{
+height:70vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:0 10%;
+background:
+linear-gradient(rgba(5,8,22,.85),
+rgba(5,8,22,.95));
+}
+
+.hero-content h1{
+font-size:4rem;
+margin-bottom:20px;
+line-height:1.2;
+}
+
+.hero-content span{
+color:#00e5ff;
+}
+
+.hero-content p{
+max-width:900px;
+margin:auto;
+font-size:1.2rem;
+line-height:1.8;
+color:#cfcfcf;
+}
+
+.section{
+padding:100px 10%;
+}
+
+.section-title{
+font-size:3rem;
+text-align:center;
+margin-bottom:50px;
+color:#00e5ff;
+}
+
+.content{
+max-width:1100px;
+margin:auto;
+text-align:center;
+font-size:1.1rem;
+line-height:2;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:30px;
+}
+
+.card{
+background:#0d1326;
+padding:40px;
+border-radius:15px;
+transition:.4s;
+border:1px solid rgba(0,229,255,.2);
+}
+
+.card:hover{
+transform:translateY(-10px);
+border-color:#00e5ff;
+}
+
+.card h3{
+margin-bottom:15px;
+color:#00e5ff;
+}
+
+.card p{
+line-height:1.8;
+}
+
+.stats{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:25px;
+text-align:center;
+}
+
+.stat-box{
+background:#0d1326;
+padding:40px;
+border-radius:15px;
+border:1px solid rgba(0,229,255,.2);
+}
+
+.stat-box h2{
+font-size:3rem;
+color:#00e5ff;
+margin-bottom:10px;
+}
+
+.timeline{
+max-width:1100px;
+margin:auto;
+}
+
+.timeline-item{
+background:#0d1326;
+padding:30px;
+margin-bottom:20px;
+border-left:5px solid #00e5ff;
+border-radius:10px;
+}
+
+.timeline-item h3{
+color:#00e5ff;
+margin-bottom:10px;
+}
+
+.cta{
+text-align:center;
+padding:100px 10%;
+background:#0d1326;
+}
+
+.btn{
+display:inline-block;
+padding:15px 35px;
+margin-top:25px;
+background:#00e5ff;
+color:#050816;
+text-decoration:none;
+font-weight:bold;
+border-radius:50px;
+}
+
+footer{
+background:#000;
+text-align:center;
+padding:40px;
+}
+
+@media(max-width:768px){
+
+.hero-content h1{
+font-size:2.5rem;
+}
+
+nav{
+display:none;
+}
+
+.section-title{
+font-size:2rem;
+}
+
+}
+
+</style>
+
+</head>
+<body>
+
+<header>
+
+<div class="logo">
+PROJECT TRINETRA
+</div>
+
+<nav>
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="services.html">Services</a></li>
+<li><a href="products.html">Products</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+</nav>
+
+</header>
+
+<section class="hero">
+
+<div class="hero-content">
+
+<h1>
+About <span>Project TRINETRA</span>
+</h1>
+
+<p>
+Technology. Innovation. Research.
+Building future-ready capabilities through
+software engineering, artificial intelligence,
+digital systems, and long-term technological development.
+</p>
+
+</div>
+
+</section>
+
+<section class="section">
+
+<h2 class="section-title">
+Who We Are
+</h2>
+
+<div class="content">
+
+<p>
+
+Project TRINETRA is a technology and innovation initiative
+focused on software engineering, artificial intelligence,
+automation, digital transformation, research, and emerging technologies.
+
+Our objective is to develop meaningful technological capabilities,
+deliver high-quality digital solutions, and contribute toward
+future-focused innovation and capability building.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="section">
+
+<h2 class="section-title">
+Vision & Mission
+</h2>
+
+<div class="cards">
+
+<div class="card">
+
+<h3>Our Vision</h3>
+
+<p>
+
+To establish Project TRINETRA as a globally recognized
+technology and innovation initiative contributing toward
+advanced capability development and future technologies.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Our Mission</h3>
+
+<p>
+
+To create impactful technology solutions, support innovation,
+promote research, and continuously develop future-ready capabilities.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="section">
+
+<h2 class="section-title">
+Core Values
+</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Innovation</h3>
+<p>Driving progress through creativity and future-focused thinking.</p>
+</div>
+
+<div class="card">
+<h3>Research</h3>
+<p>Exploring technologies capable of solving future challenges.</p>
+</div>
+
+<div class="card">
+<h3>Excellence</h3>
+<p>Maintaining quality, professionalism, and continuous improvement.</p>
+</div>
+
+<div class="card">
+<h3>Integrity</h3>
+<p>Operating with responsibility, transparency, and commitment.</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="section">
+
+<h2 class="section-title">
+Strategic Focus Areas
+</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Software Engineering</h3>
+<p>Advanced software solutions and scalable platforms.</p>
+</div>
+
+<div class="card">
+<h3>Artificial Intelligence</h3>
+<p>AI systems, automation, and intelligent digital solutions.</p>
+</div>
+
+<div class="card">
+<h3>Research & Development</h3>
+<p>Innovation-driven exploration and future technologies.</p>
+</div>
+
+<div class="card">
+<h3>Cybersecurity</h3>
+<p>Secure architectures and resilient digital ecosystems.</p>
+</div>
+
+<div class="card">
+<h3>Emerging Technologies</h3>
+<p>Exploring next-generation technology opportunities.</p>
+</div>
+
+<div class="card">
+<h3>Digital Innovation</h3>
+<p>Transforming ideas into impactful digital capabilities.</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="section">
+
+<h2 class="section-title">
+Strategic Roadmap
+</h2>
+
+<div class="timeline">
+
+<div class="timeline-item">
+<h3>Phase 1</h3>
+<p>Digital Services & Technology Solutions</p>
+</div>
+
+<div class="timeline-item">
+<h3>Phase 2</h3>
+<p>AI Tools, Automation & Advanced Software Systems</p>
+</div>
+
+<div class="timeline-item">
+<h3>Phase 3</h3>
+<p>Research & Development Expansion</p>
+</div>
+
+<div class="timeline-item">
+<h3>Phase 4</h3>
+<p>Emerging Technologies & Innovation Programs</p>
+</div>
+
+<div class="timeline-item">
+<h3>Phase 5</h3>
+<p>Future Strategic Technology Initiatives</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="section">
+
+<h2 class="section-title">
+Why Project TRINETRA
+</h2>
+
+<div class="stats">
+
+<div class="stat-box">
+<h2>AI</h2>
+<p>Artificial Intelligence Solutions</p>
+</div>
+
+<div class="stat-box">
+<h2>R&D</h2>
+<p>Research & Development</p>
+</div>
+
+<div class="stat-box">
+<h2>WEB</h2>
+<p>Digital & Software Engineering</p>
+</div>
+
+<div class="stat-box">
+<h2>FUTURE</h2>
+<p>Emerging Technologies</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="cta">
+
+<h2>
+Building The Future Through Innovation
+</h2>
+
+<p>
+
+We welcome collaboration opportunities,
+technology partnerships, innovation initiatives,
+and future-focused development programs.
+
+</p>
+
+<a href="contact.html" class="btn">
+Contact Us
+</a>
+
+</section>
+
+<footer>
+
+<p>
+
+© 2026 PROJECT TRINETRA
+All Rights Reserved.
+
+</p>
+
+</footer>
+
+</body>
+</html>
